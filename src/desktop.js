@@ -18,7 +18,7 @@ export function mountDesktop(root) {
       <header class="d-top">
         <span class="d-mark"><span class="d-dot"></span> apex · ночные заезды</span>
         <nav class="d-nav">
-          <a href="#tracks">трассы</a>
+          <a href="#tracks" aria-current="page">трассы</a>
           <a href="#garage">гараж</a>
           <a href="#races">заезды</a>
         </nav>
